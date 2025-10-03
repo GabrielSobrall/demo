@@ -15,4 +15,5 @@ public class Produto {
     private Double estoque;
     private String categoria;
     
+    
 }
